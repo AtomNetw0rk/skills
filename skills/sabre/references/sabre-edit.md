@@ -17,10 +17,11 @@ your environment cannot download the clips or run ffmpeg, cut it on the server w
 
 ## Get the clips
 
-Each finished clip has a `mediaUrl` from `fetch_status`. Download it:
+For each finished clip, `fetch_status` gives a download link that works for 10 minutes (`create_download_link` makes
+a new one from its asset id). Download it:
 
 ```
-curl -L -o clips/s01.mp4 "<mediaUrl>"
+curl -L -o clips/s01.mp4 "<download link>"
 ```
 
 If downloads are blocked in your environment, go to Rendering on the server.
@@ -158,7 +159,7 @@ Keep `final.mp4` for download and make a small preview if it is over about 50 MB
 
 ## Rendering on the server
 
-When you cannot download the clips or run ffmpeg, call `render_edit` with each piece's `mediaUrl`, in and out
+When you cannot download the clips or run ffmpeg, call `render_edit` with each piece's asset id, in and out
 point, and every track and sound effect with its start time. It joins the pieces with hard cuts and saves the
 video to the user's library. The clips' own sound drops to a bed under any track you pass; give a voiceover
 `volume` 1 and music about 0.6 so the words stay clear. It adds no text or effects, so name the ones the plan

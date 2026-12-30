@@ -47,6 +47,6 @@ with no recipe here needs no skill: call `generate_image` or `generate_video`.
    the user names wins. If the reply says the plan cannot use that model, retry once without `model`.
 4. **Recipes with several steps** (a still, then a video; for Talking avatar a read, then a video): say first
    what it makes. After each call that feeds the next, call `fetch_status` once with its uuid as `id` and
-   `sync: true`, and pass the finished `mediaUrl` on: an image as the video's `image_url`, a read as its
+   `sync: true`, and pass the finished asset's id on: an image as the video's `image_url`, a read as its
    `audio_url`. If a step failed, say so and stop.
 5. **Reply** with what the recipe asks for, and one line on the choices used.

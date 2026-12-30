@@ -56,6 +56,7 @@ which job and the rules every hand-off follows.
 | A person talking to camera from a photo and a script | `generate_speech` then `generate_video`, Talking avatar recipe in `make-asset` |
 | Captions burned into a finished video | `generate_video_captions` |
 | Finished clips cut into one video, when you cannot run ffmpeg | `render_edit` |
+| A 9:16, 1:1 or 16:9 version, a crop, clips joined with a fade, dissolve or slide, or a frame as a thumbnail | `reformat_video` |
 | Music, a jingle, a background track | `generate_music` |
 | A sound effect: whoosh, hit, riser, ambience | `generate_sound_effect` |
 | A video ad with a presenter (UGC, review, demo, hyper-motion) | `create_ad`, then `generate_ad` |
